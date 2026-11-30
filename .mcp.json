@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "instatus": {
+      "type": "http",
+      "url": "https://mcp.instatus.com/mcp"
+    }
+  }
+}

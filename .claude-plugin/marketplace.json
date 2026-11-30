@@ -1,0 +1,19 @@
+{
+  "name": "instatus",
+  "owner": {
+    "name": "Instatus",
+    "url": "https://instatus.com"
+  },
+  "metadata": {
+    "description": "Instatus status pages, uptime monitoring and observability for coding agents."
+  },
+  "plugins": [
+    {
+      "name": "instatus",
+      "source": "./",
+      "description": "Status pages, uptime monitoring and observability for the app you are building.",
+      "repository": "https://github.com/instatushq/instatus-plugin",
+      "license": "MIT"
+    }
+  ]
+}

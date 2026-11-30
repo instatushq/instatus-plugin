@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "instatus",
+  "version": "1.0.0",
+  "description": "Status pages, uptime monitoring and observability for the app you are building: post incidents, add monitors and send logs, traces and errors to Instatus.",
+  "author": {
+    "name": "Instatus",
+    "url": "https://instatus.com"
+  },
+  "homepage": "https://instatus.com/help/mcp",
+  "repository": "https://github.com/instatushq/instatus-plugin",
+  "license": "MIT",
+  "keywords": [
+    "instatus",
+    "status-page",
+    "incidents",
+    "uptime",
+    "monitoring",
+    "cron",
+    "observability",
+    "opentelemetry",
+    "errors",
+    "vercel",
+    "nextjs"
+  ]
+}
