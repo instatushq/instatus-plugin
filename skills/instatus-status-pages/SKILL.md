@@ -30,4 +30,4 @@ Generate an `idempotency_key` (a UUID) before a write. If the tool reports the o
 Each error says what went wrong, whether the action happened, and what to do next. Follow that. A permission error is not a wrong id: do not try other pages.
 
 ## Beyond incidents
-Maintenances, components and subscribers have their own tools, including editing and removing them. For metrics, templates, monitors or on-call use `instatus_search_api` → `instatus_describe_api`, then `instatus_read_api`. Call `instatus_write_api` only when the user asked for that change; a DELETE through it cannot be undone.
+Maintenances, components and subscribers have their own tools, including editing and removing them. For metrics, templates, monitors or on-call use `instatus_search_api` → `instatus_describe_api`, then `instatus_read_api`. Call `instatus_create_api`, `instatus_update_api` or `instatus_delete_api` (the describe result names which) only when the user asked for that change; a delete cannot be undone.

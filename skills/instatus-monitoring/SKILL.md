@@ -20,7 +20,7 @@ Read the project instead of asking where you can:
 Show the list (name, URL or job, how often) and get the user's go-ahead before creating anything. Monitor production only, unless the user also wants a stable staging URL. Preview deployment URLs change every deploy.
 
 ## 3. Create uptime monitors
-Use `instatus_search_api` for "Create a Monitor", read its contract with `instatus_describe_api`, then call `instatus_write_api` with `POST /monitors`. Sensible defaults:
+Use `instatus_search_api` for "Create a Monitor", read its contract with `instatus_describe_api`, then call `instatus_create_api` with `POST /monitors`. Sensible defaults:
 
 | Field | Value |
 | --- | --- |
