@@ -14,7 +14,7 @@ Status pages, uptime monitoring and observability for the app you are building, 
 npx plugins add instatushq/instatus-plugin
 ```
 
-This installs into every agent it finds: Claude Code, Cursor, Codex, GitHub Copilot CLI, VS Code and others. Add `--target <agent>` to pick one.
+This installs into every agent it finds: Claude Code, Grok Build, Codex, GitHub Copilot CLI, VS Code and others. Add `--target <agent>` to pick one.
 
 In Claude Code you can also add it as a marketplace:
 
