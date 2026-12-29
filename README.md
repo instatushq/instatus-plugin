@@ -1,6 +1,6 @@
 # Instatus plugin for coding agents
 
-Status pages, uptime monitoring and observability for the app you are building, from your coding agent. It bundles the [Instatus MCP server](https://instatus.com/help/mcp) with three skills:
+[Status pages](https://instatus.com/status-pages), [uptime monitoring](https://instatus.com/uptime-monitoring) and [observability](https://instatus.com/observability) for the app you are building, from your coding agent. It bundles the [Instatus MCP server](https://instatus.com/help/mcp) with three skills:
 
 | Skill | What it does |
 | --- | --- |
